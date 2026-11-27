@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REVERIE — Индитроник / Саунд-продюсер</title>
+    <meta name="description" content="Официальный сайт REVERIE (Радмила Камалова) — российской индитроник-исполнительницы, автора песен и саунд-продюсера из Уфы.">
+    <!-- Подключение шрифтов Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Unbounded:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Иконки (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Фоновое свечение -->
+    <div class="glow-bg glow-1"></div>
+    <div class="glow-bg glow-2"></div>
+
+    <main class="container">
+        <!-- Секция "Hero" -->
+        <header class="hero">
+            <div class="hero-content">
+                <p class="hero-subtitle fade-in">Российская индитроник-исполнительница</p>
+                <h1 class="hero-title fade-in delay-1">REVERIE</h1>
+                <p class="hero-desc fade-in delay-2">Камалова Радмила Радиковна<br>Автор песен · Саунд-продюсер</p>
+                <div class="hero-buttons fade-in delay-3">
+                    <a href="#music" class="btn btn-primary">Слушать</a>
+                    <a href="#contact" class="btn btn-outline">Контакты</a>
+                </div>
+            </div>
+            <div class="hero-image fade-in delay-2">
+                <!-- Декоративный элемент вместо фото, так как фото нет -->
+                <div class="image-placeholder">
+                    <i class="fa-solid fa-compact-disc spin-slow"></i>
+                </div>
+            </div>
+        </header>
+
+        <!-- Секция "Обо мне" -->
+        <section id="about" class="section">
+            <h2 class="section-title fade-in">Обо мне</h2>
+            <div class="about-grid">
+                <div class="about-text fade-in">
+                    <p>Родилась 15 ноября 1999 года в Уфе. Создаю музыку на стыке инди-электроники и экспериментального звучания. Пишу тексты, продюсирую треки и ищу новые формы звука.</p>
+                    <p>Моё творчество — это попытка поймать ускользающие эмоции и превратить их в звуковые ландшафты. Добро пожаловать в мою вселенную.</p>
+                </div>
+                <div class="about-skills fade-in delay-1">
+                    <div class="skill-tag">Индитроник</div>
+                    <div class="skill-tag">Электроника</div>
+                    <div class="skill-tag">Songwriting</div>
+                    <div class="skill-tag">Sound Design</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "Музыка" -->
+        <section id="music" class="section">
+            <h2 class="section-title fade-in">Музыка</h2>
+            <p class="section-subtitle fade-in delay-1">Слушайте на любимой платформе</p>
+            <div class="music-links fade-in delay-2">
+                <!-- Ссылка на BandLink (основная) -->
+                <a href="https://band.link/fay2z" target="_blank" rel="noopener" class="music-card">
+                    <i class="fa-solid fa-link"></i>
+                    <span>BandLink</span>
+                    <span class="card-arrow">&rarr;</span>
+                </a>
+                <!-- Заглушки для других платформ. Замените # на реальные ссылки, когда они появятся -->
+                <a href="https://music.yandex.ru/" target="_blank" rel="noopener" class="music-card">
+                    <i class="fa-brands fa-yandex"></i>
+                    <span>Яндекс Музыка</span>
+                    <span class="card-arrow">&rarr;</span>
+                </a>
+                <a href="https://open.spotify.com/" target="_blank" rel="noopener" class="music-card">
+                    <i class="fa-brands fa-spotify"></i>
+                    <span>Spotify</span>
+                    <span class="card-arrow">&rarr;</span>
+                </a>
+                <a href="https://music.apple.com/" target="_blank" rel="noopener" class="music-card">
+                    <i class="fa-brands fa-apple"></i>
+                    <span>Apple Music</span>
+                    <span class="card-arrow">&rarr;</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Секция "Контакты" -->
+        <section id="contact" class="section">
+            <h2 class="section-title fade-in">Контакты</h2>
+            <div class="contact-grid">
+                <div class="contact-card fade-in">
+                    <i class="fa-solid fa-envelope"></i>
+                    <h3>Для сотрудничества</h3>
+                    <a href="mailto:mgmt@reveriemusic.ru">mgmt@reveriemusic.ru</a>
+                </div>
+                <div class="contact-card fade-in delay-1">
+                    <i class="fa-brands fa-telegram"></i>
+                    <h3>Telegram</h3>
+                    <a href="https://t.me/prfenoff" target="_blank" rel="noopener">@prfenoff</a>
+                </div>
+                <div class="contact-card fade-in delay-2 qr-card">
+                    <h3>QR-код</h3>
+                    <!-- Генерация QR-кода через API -->
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://band.link/fay2z&bgcolor=1a1a1a&color=ffffff" alt="QR-код на страницу BandLink">
+                    <p class="qr-note">Наведите камеру</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Футер -->
+        <footer class="footer">
+            <p>&copy; 2026 REVERIE. Все права защищены.</p>
+            <p class="footer-domain">reveriemusic.ru</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
